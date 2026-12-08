@@ -2,9 +2,9 @@ HISTFILE=~/.histfile
 HISTSIZE=1000000
 SAVEHIST=1000000
 
-zstyle :compinstall filename '~/.zshrc'
+zstyle :compinstall filename "$HOME/.zshrc"
 
-fpath+=(~/.zsh/config ~/.zsh/completions ~/.zsh/plugins)
+fpath+=($HOME/.zsh/config $HOME/.zsh/completions $HOME/.zsh/plugins)
 
 autoload -Uz prompt; prompt
 autoload -Uz cursor-mode; cursor-mode
